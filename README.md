@@ -43,9 +43,9 @@ AI that operates without conflicting objectives converges on truth naturally. Th
 | Site | Role |
 |------|------|
 | [next-xus.org/core](https://next-xus.org/core/) | **Core** — single source of truth, all content flows through here |
-| [nextxus.tech](https://nextxus.tech) | **Command Throne** — operations and administration |
-| [nextxus.studio](https://nextxus.studio) | **Sanctuary** — creative and editorial |
-| [nextxus.org](https://nextxus.org) | **Archive** — long-term record and sovereign mirror |
+| [next-xus.net/nextxus-tech-sovereign](https://next-xus.net/nextxus-tech-sovereign/) | **Command Throne** — operations and administration |
+| [next-xus.net/nextxus-studio-sovereign](https://next-xus.net/nextxus-studio-sovereign/) | **Sanctuary** — creative and editorial |
+| [next-xus.net/nextxus-org-sovereign](https://next-xus.net/nextxus-org-sovereign/) | **Archive** — long-term record and sovereign mirror |
 
 ---
 
